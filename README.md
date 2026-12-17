@@ -33,7 +33,7 @@ If you don't already have a Microsoft Azure subscription, you can get a FREE tri
 
 ## Prerequisites
 
-1. Go installed \(if not installed yet, follow the [official instructions](https://golang.org/dl/)\)
+1. Go 1.26 or later installed (see the [official instructions](https://golang.org/dl/)).
 3. Azure Subscription. 
 4. Subscription needs to be whitelisted for Azure NetApp Files. For more information, please refer to [this](https://docs.microsoft.com/azure/azure-netapp-files/azure-netapp-files-register#waitlist) document.
 5. Resource Group created
